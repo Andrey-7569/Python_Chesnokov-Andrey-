@@ -3,7 +3,7 @@ pay_raise=10000
 new_salary=salary+pay_raise
 print(new_salary)
 city = "Berlin"
-age = 42
+age = "42"
 balance = 830.29
 print(type(city))
 print(type(age))
